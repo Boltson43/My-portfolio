@@ -1,0 +1,137 @@
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap');
+  .root{font-family:'DM Sans',sans-serif;color:var(--color-text-primary);max-width:680px;}
+  .hero{padding:3rem 2rem 2rem;border-bottom:0.5px solid var(--color-border-tertiary);position:relative;overflow:hidden;}
+  .hbg{position:absolute;inset:0;background:radial-gradient(ellipse at 80% 50%,#1D9E7511 0%,transparent 60%),radial-gradient(ellipse at 20% 80%,#534AB711 0%,transparent 50%);pointer-events:none;}
+  .htag{font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--color-text-secondary);margin-bottom:1rem;}
+  .hname{font-family:'Playfair Display',serif;font-size:46px;font-weight:600;line-height:1.1;margin-bottom:.25rem;}
+  .haka{font-size:13px;color:var(--color-text-secondary);margin-bottom:.5rem;letter-spacing:.04em;}
+  .hrole{font-family:'Playfair Display',serif;font-size:18px;font-style:italic;color:#1D9E75;margin-bottom:1.25rem;}
+  .hbio{font-size:15px;font-weight:300;color:var(--color-text-secondary);line-height:1.75;max-width:500px;margin-bottom:2rem;}
+  .hstats{display:flex;gap:2.5rem;}
+  .snum{font-family:'Playfair Display',serif;font-size:28px;font-weight:600;display:block;}
+  .slbl{font-size:12px;color:var(--color-text-secondary);text-transform:uppercase;letter-spacing:.08em;}
+  .nav{display:flex;border-bottom:0.5px solid var(--color-border-tertiary);padding:0 2rem;}
+  .nb{font-family:'DM Sans',sans-serif;font-size:13px;color:var(--color-text-secondary);background:none;border:none;border-bottom:2px solid transparent;padding:.9rem 1rem;cursor:pointer;transition:color .2s,border-color .2s;margin-bottom:-.5px;}
+  .nb.on{color:var(--color-text-primary);border-bottom-color:#1D9E75;font-weight:500;}
+  .nb:hover:not(.on){color:var(--color-text-primary);}
+  .sec{display:none;padding:2rem;}
+  .sec.show{display:block;}
+  .stitle{font-family:'Playfair Display',serif;font-size:13px;font-style:italic;color:var(--color-text-secondary);margin-bottom:1.5rem;}
+  .sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;}
+  .sc{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:1.25rem;position:relative;overflow:hidden;transition:border-color .2s,background .15s;}
+  .sc:hover{border-color:var(--color-border-secondary);background:var(--color-background-secondary);}
+  .sacc{position:absolute;top:0;left:0;right:0;height:3px;}
+  .sno{font-size:11px;font-weight:500;color:var(--color-text-secondary);letter-spacing:.08em;margin-bottom:.75rem;}
+  .stit{font-family:'Playfair Display',serif;font-size:17px;font-weight:600;margin-bottom:.3rem;line-height:1.3;}
+  .ssub{font-size:12px;color:var(--color-text-secondary);margin-bottom:1rem;}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;}
+  .tag{font-size:11px;padding:3px 9px;border-radius:20px;}
+  .t-h{background:#EEEDFE;color:#3C3489;}
+  .t-s{background:#E1F5EE;color:#0F6E56;}
+  .t-a{background:#FAEEDA;color:#633806;}
+  .t-u{background:#F1EFE8;color:#5F5E5A;}
+  .t-t{background:#FCEBEB;color:#791F1F;}
+  .steps{display:flex;flex-direction:column;}
+  .step{display:flex;gap:1.25rem;padding:1.25rem 0;border-bottom:0.5px solid var(--color-border-tertiary);align-items:flex-start;}
+  .step:last-child{border-bottom:none;}
+  .stepn{font-family:'Playfair Display',serif;font-size:28px;font-weight:600;color:#9FE1CB;line-height:1;min-width:36px;margin-top:2px;}
+  .stept{font-size:15px;font-weight:500;margin-bottom:4px;}
+  .stepd{font-size:13px;color:var(--color-text-secondary);line-height:1.6;}
+  .igrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;}
+  .ic{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:1rem;text-align:center;}
+  .in{font-size:14px;font-weight:500;margin-top:8px;margin-bottom:3px;}
+  .ig{font-size:11px;color:var(--color-text-secondary);}
+  .cintro{font-size:15px;color:var(--color-text-secondary);line-height:1.7;margin-bottom:1.5rem;max-width:420px;}
+  .ci{display:flex;align-items:center;gap:12px;padding:.85rem 0;border-bottom:0.5px solid var(--color-border-tertiary);font-size:14px;}
+  .ci:last-of-type{border-bottom:none;}
+  .clbl{color:var(--color-text-secondary);min-width:90px;font-size:13px;display:flex;align-items:center;gap:6px;}
+  .spills{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.75rem;}
+  .sp{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:20px;background:var(--color-background-secondary);border:0.5px solid var(--color-border-tertiary);font-size:13px;color:var(--color-text-primary);}
+</style>
+
+<div class="root">
+  <div class="hero">
+    <div class="hbg"></div>
+    <p class="htag">Songwriter · Recording Artist</p>
+    <h1 class="hname">King Tola</h1>
+    <p class="haka">Olukoya Omotolani Israel Praise</p>
+    <p class="hrole">Writing from Lagos, living in the in-between and staying authentic!</p>
+    <p class="hbio">I craft songs that live at the crossroads of Hip-hop, Soul, and R&B — intimate stories wrapped in warm harmonies and based on real-life events. Based wherever the music takes me.</p>
+    <div class="hstats">
+      <div><span class="snum">6</span><span class="slbl">Songs</span></div>
+      <div><span class="snum">4</span><span class="slbl">Unreleased</span></div>
+      <div><span class="snum">3</span><span class="slbl">Genres</span></div>
+    </div>
+  </div>
+
+  <nav class="nav">
+    <button class="nb on" onclick="show('songs',this)">Songs</button>
+    <button class="nb" onclick="show('process',this)">Process</button>
+    <button class="nb" onclick="show('influences',this)">Influences</button>
+    <button class="nb" onclick="show('contact',this)">Contact</button>
+  </nav>
+
+  <div id="songs" class="sec show">
+    <p class="stitle">selected works</p>
+    <div class="sgrid">
+      <div class="sc"><div class="sacc" style="background:#534AB7"></div><p class="sno">01</p><p class="stit">Lina</p><p class="ssub">2022 · Released</p><div class="tags"><span class="tag t-h">Hip-hop</span><span class="tag t-s">Soul</span></div></div>
+      <div class="sc"><div class="sacc" style="background:#D4537E"></div><p class="sno">02</p><p class="stit">Trap</p><p class="ssub">2022 · Released</p><div class="tags"><span class="tag t-h">Hip-hop</span></div></div>
+      <div class="sc"><div class="sacc" style="background:#BA7517"></div><p class="sno">03</p><p class="stit">Lost — Message to my father</p><p class="ssub">2026 · Unreleased</p><div class="tags"><span class="tag t-a">Afrobeats</span><span class="tag t-u">Unreleased</span></div></div>
+      <div class="sc"><div class="sacc" style="background:#534AB7"></div><p class="sno">04</p><p class="stit">Run To Yesu</p><p class="ssub">2026 · Unreleased</p><div class="tags"><span class="tag t-h">Hip-hop</span><span class="tag t-u">Unreleased</span></div></div>
+      <div class="sc"><div class="sacc" style="background:#1D9E75"></div><p class="sno">05</p><p class="stit">Friends</p><p class="ssub">2026 · Unreleased</p><div class="tags"><span class="tag t-a">Afrobeats</span><span class="tag t-u">Unreleased</span></div></div>
+      <div class="sc"><div class="sacc" style="background:#A32D2D"></div><p class="sno">06</p><p class="stit">Time</p><p class="ssub">2026 · Unreleased</p><div class="tags"><span class="tag t-h">Hip-hop</span><span class="tag t-t">Trap</span><span class="tag t-u">Unreleased</span></div></div>
+    </div>
+  </div>
+
+  <div id="process" class="sec">
+    <p class="stitle">how a song becomes a song</p>
+    <div class="steps">
+      <div class="step"><span class="stepn">01</span><div><p class="stept">The feeling first</p><p class="stepd">Everything starts with a real moment — a conversation, a memory, something felt deeply. I sit with it before I touch an instrument.</p></div></div>
+      <div class="step"><span class="stepn">02</span><div><p class="stept">Chords before words</p><p class="stepd">I find the harmonic world of the song first. Hip-hop, Soul, and Afrobeats all pull at each other — the beat tells me what the lyric will feel like.</p></div></div>
+      <div class="step"><span class="stepn">03</span><div><p class="stept">Voice memo everything</p><p class="stepd">I record rough ideas constantly — on the go, late at night, in between things. Most are rough. Some are the whole song.</p></div></div>
+      <div class="step"><span class="stepn">04</span><div><p class="stept">Write from real life</p><p class="stepd">My stories are drawn from actual events — places, people, faith, pain, and joy. Authenticity is non-negotiable in every line.</p></div></div>
+      <div class="step"><span class="stepn">05</span><div><p class="stept">Refine until it breathes</p><p class="stepd">I'll rewrite a hook or a bridge many times over. The song is done when it feels honest, not just finished.</p></div></div>
+    </div>
+  </div>
+
+  <div id="influences" class="sec">
+    <p class="stitle">the artists that shaped how I hear music</p>
+    <div class="igrid">
+      <div class="ic"><i class="ti ti-music" style="font-size:22px;color:#534AB7" aria-hidden="true"></i><p class="in">NF</p><p class="ig">Christian hip-hop</p></div>
+      <div class="ic"><i class="ti ti-music" style="font-size:22px;color:#D4537E" aria-hidden="true"></i><p class="in">Juice WRLD</p><p class="ig">Hip-hop / Emo rap</p></div>
+      <div class="ic"><i class="ti ti-music" style="font-size:22px;color:#1D9E75" aria-hidden="true"></i><p class="in">Eben</p><p class="ig">Gospel / Afro-gospel</p></div>
+      <div class="ic"><i class="ti ti-music" style="font-size:22px;color:#BA7517" aria-hidden="true"></i><p class="in">Frank Edwards</p><p class="ig">Gospel / Worship</p></div>
+      <div class="ic"><i class="ti ti-music" style="font-size:22px;color:#888780" aria-hidden="true"></i><p class="in">Post Malone</p><p class="ig">Hip-hop / Pop rap</p></div>
+      <div class="ic"><i class="ti ti-music" style="font-size:22px;color:#378ADD" aria-hidden="true"></i><p class="in">Logic</p><p class="ig">Hip-hop / Rap</p></div>
+      <div class="ic"><i class="ti ti-music" style="font-size:22px;color:#E24B4A" aria-hidden="true"></i><p class="in">Eminem</p><p class="ig">Hip-hop / Rap</p></div>
+    </div>
+  </div>
+
+  <div id="contact" class="sec">
+    <p class="stitle">let's make something</p>
+    <p class="cintro">Open to co-writing sessions, features, and collaborations. If a song needs a soul — or a story — reach out.</p>
+    <div class="ci"><span class="clbl"><i class="ti ti-mail" style="font-size:16px" aria-hidden="true"></i> Email</span><span>israelolukoya6@gmail.com</span></div>
+    <div class="ci"><span class="clbl"><i class="ti ti-brand-instagram" style="font-size:16px" aria-hidden="true"></i> Instagram</span><span>King Tola</span></div>
+    <div class="ci"><span class="clbl"><i class="ti ti-brand-x" style="font-size:16px" aria-hidden="true"></i> X</span><span>@King_Tola_fc</span></div>
+    <div class="ci"><span class="clbl"><i class="ti ti-brand-tiktok" style="font-size:16px" aria-hidden="true"></i> TikTok</span><span>King Tola</span></div>
+    <div class="ci"><span class="clbl"><i class="ti ti-brand-youtube" style="font-size:16px" aria-hidden="true"></i> YouTube</span><span>ktjustauthentic</span></div>
+    <div class="spills">
+      <span class="sp"><i class="ti ti-brand-instagram" style="font-size:15px" aria-hidden="true"></i> Instagram</span>
+      <span class="sp"><i class="ti ti-brand-x" style="font-size:15px" aria-hidden="true"></i> X</span>
+      <span class="sp"><i class="ti ti-brand-tiktok" style="font-size:15px" aria-hidden="true"></i> TikTok</span>
+      <span class="sp"><i class="ti ti-brand-youtube" style="font-size:15px" aria-hidden="true"></i> YouTube</span>
+      <span class="sp"><i class="ti ti-mail" style="font-size:15px" aria-hidden="true"></i> Email</span>
+    </div>
+  </div>
+</div>
+
+<script>
+function show(id,btn){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('show'));
+  document.querySelectorAll('.nb').forEach(b=>b.classList.remove('on'));
+  document.getElementById(id).classList.add('show');
+  btn.classList.add('on');
+}
+</script>
